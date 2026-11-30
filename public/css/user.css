@@ -1,0 +1,1356 @@
+/* =========================================================
+   USER DASHBOARD STYLES
+   Matches global site pattern from style.css:
+   - 4px border radius (not Bootstrap default)
+   - #eb2627 accent on hover
+   - thin 1.5px borders in warm neutral tones
+   - soft shadow + translateY lift on hover
+   ========================================================= */
+
+/* ---------- Layout ---------- */
+.dashboard-section {
+    padding: 30px 10px;
+    background: #fff;
+}
+
+.dashboard-section h2 {
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.dashboard-section .text-muted {
+    font-family: "Sarala", sans-serif;
+}
+
+/* ---------- Breadcrumb ---------- */
+.dashboard-section .breadcrumb {
+    background: transparent;
+    padding: 0;
+    margin-bottom: 0;
+    font-size: 0.85rem;
+}
+
+.dashboard-section .breadcrumb-item a {
+    color: #666;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.dashboard-section .breadcrumb-item a:hover {
+    color: var(--dark-red);
+}
+
+.dashboard-section .breadcrumb-item.active {
+    color: var(--dark-red);
+    font-weight: 600;
+}
+
+/* ---------- Stat Cards ---------- */
+.dash-stat-card {
+    border: 1.5px solid #f0ece6;
+    border-radius: 4px;
+    background: #fff;
+    padding: 28px 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.dash-stat-card:hover {
+    border-color: var(--dark-red);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    transform: translateY(-3px);
+}
+
+.dash-stat-icon {
+    font-size: 2.4rem;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+.dash-stat-icon.icon-total { color: var(--primary-color); }
+.dash-stat-icon.icon-pending { color: var(--warning); }
+.dash-stat-icon.icon-delivered { color: var(--success); }
+
+.dash-stat-number {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 4px;
+}
+
+.dash-stat-label {
+    color: #999;
+    font-size: 0.85rem;
+    margin-bottom: 0;
+    font-family: "Sarala", sans-serif;
+}
+
+/* ---------- Panel Cards (Quick Links / Account Details / Recent Orders) ---------- */
+.dash-panel {
+    border: 1.5px solid #f0ece6;
+    border-radius: 4px;
+    background: #fff;
+    transition: all 0.3s ease;
+    margin-bottom: 24px;
+}
+
+.dash-panel-header {
+    background: #fff;
+    padding: 16px 20px;
+    border-bottom: 1.5px solid #f0ece6;
+    border-radius: 4px 4px 0 0;
+}
+
+.dash-panel-header h5 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dash-panel-header h5 i {
+    color: var(--dark-red);
+}
+
+.dash-panel-body {
+    padding: 0;
+}
+
+/* ---------- Quick Links List ---------- */
+.dash-link-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 20px;
+    color: var(--primary-color);
+    text-decoration: none;
+    border-bottom: 1px solid #f5f5f5;
+    transition: all 0.25s ease;
+    font-family: "Sarala", sans-serif;
+}
+
+.dash-link-item:last-child {
+    border-bottom: none;
+}
+
+.dash-link-item i {
+    font-size: 1.05rem;
+    color: #999;
+    transition: color 0.25s ease;
+}
+
+.dash-link-item:hover {
+    background: #faf7f4;
+    color: var(--dark-red);
+    padding-left: 25px;
+}
+
+.dash-link-item:hover i {
+    color: var(--dark-red);
+}
+
+/* ---------- Account Details ---------- */
+.dash-account-body {
+    padding: 20px;
+}
+
+.dash-account-row {
+    margin-bottom: 18px;
+}
+
+.dash-account-row small {
+    color: #999;
+    font-size: 0.78rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.dash-account-row .fw-bold {
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-top: 2px;
+}
+
+.btn-edit-profile-dash {
+    display: block;
+    width: 100%;
+    text-align: center;
+    border: 1.5px solid #000;
+    border-radius: 4px;
+    padding: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #000;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-edit-profile-dash:hover {
+    background: var(--dark-red);
+    border-color: var(--dark-red);
+    color: #fff;
+}
+
+/* ---------- Recent Orders ---------- */
+.dash-panel-header .btn-view-all-dash {
+    border: 1.5px solid #000;
+    border-radius: 4px;
+    padding: 6px 14px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #000;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.dash-panel-header .btn-view-all-dash:hover {
+    background: var(--dark-red);
+    border-color: var(--dark-red);
+    color: #fff;
+}
+
+.dash-order-row {
+    padding: 18px 20px;
+    border-bottom: 1px solid #f5f5f5;
+    transition: background 0.25s ease;
+}
+
+.dash-order-row:last-child {
+    border-bottom: none;
+}
+
+.dash-order-row:hover {
+    background: #faf7f4;
+}
+
+.dash-order-number {
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 4px;
+    font-size: 0.95rem;
+}
+
+.dash-order-date {
+    color: #999;
+    font-size: 0.8rem;
+}
+
+.dash-order-date i {
+    font-size: 0.8rem;
+}
+
+.dash-order-amount {
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+/* Status badges - reuse the status color tokens */
+.dash-status-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: capitalize;
+    letter-spacing: 0.3px;
+    margin-top: 6px;
+}
+
+.dash-status-pending   { background: var(--pending-light);    color: var(--pending-dark); }
+.dash-status-confirmed { background: var(--info-light);       color: var(--info-dark); }
+.dash-status-processing{ background: var(--processing-light); color: var(--processing-dark); }
+.dash-status-shipped   { background: var(--info-light);       color: var(--info-dark); }
+.dash-status-delivered { background: var(--success-light);    color: var(--success-dark); }
+.dash-status-cancelled { background: var(--error-light);      color: var(--error-dark); }
+
+.dash-view-details {
+    display: inline-block;
+    border: 1.5px solid #000;
+    border-radius: 4px;
+    padding: 6px 14px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #000;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.dash-view-details:hover {
+    background: var(--dark-red);
+    border-color: var(--dark-red);
+    color: #fff;
+}
+
+/* ---------- Empty State ---------- */
+.dash-empty-state {
+    padding: 50px 20px;
+    text-align: center;
+    color: #999;
+}
+
+.dash-empty-state i {
+    font-size: 3rem;
+    color: #ddd;
+    margin-bottom: 12px;
+    display: inline-block;
+}
+
+.dash-empty-state p {
+    margin-bottom: 16px;
+    font-family: "Sarala", sans-serif;
+}
+
+.dash-empty-state .btn-start-shopping {
+    display: inline-block;
+    background: var(--dark-red);
+    color: #fff;
+    border-radius: 4px;
+    padding: 10px 24px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.dash-empty-state .btn-start-shopping:hover {
+    background: #1a1a1a;
+    transform: translateY(-2px);
+    color: #fff;
+}
+
+/* ---------- Profile Page Panel Header (active list item variant) ---------- */
+.dash-link-item.dash-link-active {
+    background: var(--primary-color);
+    color: #fff;
+}
+
+.dash-link-item.dash-link-active i {
+    color: #fff;
+}
+
+.dash-link-item.dash-link-active:hover {
+    background: var(--dark-red);
+    color: #fff;
+    padding-left: 20px;
+}
+
+.dash-link-item.dash-link-active:hover i {
+    color: #fff;
+}
+
+/* ---------- Profile Form ---------- */
+.dash-form-section-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--primary-color);
+    padding-bottom: 12px;
+    border-bottom: 1.5px solid #f0ece6;
+    margin-bottom: 4px;
+}
+
+.dash-form-hint {
+    font-size: 0.8rem;
+    color: #999;
+    font-family: "Sarala", sans-serif;
+}
+
+.dash-form-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 6px;
+    display: inline-block;
+}
+
+.dash-form-label .req {
+    color: var(--dark-red);
+}
+
+.dash-form-control {
+    width: 100%;
+    border-radius: 4px;
+    padding: 12px 15px;
+    border: 1.5px solid #e8e0d5;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    background: #fff;
+    font-family: "Sarala", sans-serif;
+}
+
+.dash-form-control:focus {
+    border-color: var(--dark-red);
+    box-shadow: 0 0 0 3px rgba(235, 38, 39, 0.08);
+}
+
+.dash-form-hint-text {
+    font-size: 0.78rem;
+    color: #999;
+    margin-top: 5px;
+}
+
+/* ---------- Buttons ---------- */
+.dash-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 28px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.3px;
+    text-decoration: none;
+    border: 1.5px solid transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.dash-btn-primary {
+    background: var(--primary-color);
+    color: #fff;
+    border-color: var(--primary-color);
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+.dash-btn-primary:hover {
+    background: var(--dark-red);
+    border-color: var(--dark-red);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(235, 38, 39, 0.25);
+}
+
+.dash-btn-primary:active {
+    transform: translateY(0);
+}
+
+.dash-btn-outline {
+    background: transparent;
+    color: var(--primary-color);
+    border-color: #ddd;
+}
+
+.dash-btn-outline:hover {
+    border-color: var(--primary-color);
+    background: #faf7f4;
+    color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+/* ---------- Alerts ---------- */
+.dash-alert {
+    border-radius: 4px;
+    padding: 14px 18px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+    border: 1.5px solid transparent;
+}
+
+.dash-alert-success {
+    background: var(--success-light);
+    color: var(--success-dark);
+    border-color: rgba(34, 197, 94, 0.25);
+}
+
+.dash-alert-danger {
+    background: var(--error-light);
+    color: var(--error-dark);
+    border-color: rgba(239, 68, 68, 0.25);
+}
+
+.dash-alert .btn-close {
+    font-size: 0.75rem;
+    opacity: 0.6;
+}
+
+.dash-alert .btn-close:hover {
+    opacity: 1;
+}
+
+/* ---------- Account Info Mini Panel ---------- */
+.dash-info-mini {
+    padding: 20px;
+}
+
+.dash-info-mini h6 {
+    font-weight: 700;
+    color: var(--primary-color);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+}
+
+.dash-info-mini small {
+    color: #999;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.dash-info-mini .info-value {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-top: 3px;
+}
+
+/* ---------- Order List Card ---------- */
+.dash-order-card {
+    border: 1.5px solid #f0ece6;
+    border-radius: 4px;
+    background: #fff;
+    padding: 22px;
+    margin-bottom: 18px;
+    transition: all 0.3s ease;
+}
+
+.dash-order-card:hover {
+    border-color: var(--dark-red);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    transform: translateY(-3px);
+}
+
+.dash-order-card-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.dash-order-meta {
+    font-size: 0.82rem;
+    color: #999;
+    margin-bottom: 4px;
+    font-family: "Sarala", sans-serif;
+}
+
+.dash-order-meta i {
+    color: #bbb;
+    margin-right: 2px;
+}
+
+.dash-order-meta a {
+    color: var(--dark-red);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.dash-order-meta a:hover {
+    text-decoration: underline;
+}
+
+.dash-order-card-total {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 14px;
+}
+
+/* Order-status pill (reuses dash-status-badge base look, slightly larger) */
+.dash-status-pill {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: capitalize;
+    letter-spacing: 0.3px;
+}
+
+.dash-status-pill.status-pending     { background: var(--pending-light);    color: var(--pending-dark); }
+.dash-status-pill.status-confirmed   { background: var(--info-light);       color: var(--info-dark); }
+.dash-status-pill.status-processing  { background: var(--processing-light); color: var(--processing-dark); }
+.dash-status-pill.status-shipped     { background: var(--info-light);       color: var(--info-dark); }
+.dash-status-pill.status-delivered   { background: var(--success-light);    color: var(--success-dark); }
+.dash-status-pill.status-cancelled   { background: var(--error-light);      color: var(--error-dark); }
+.dash-status-pill.status-returned    { background: var(--disabled-light);   color: var(--disabled-dark); }
+
+/* Return-status pill - visually distinct (outlined) so it never gets confused with the order status pill */
+.dash-return-pill {
+    display: inline-block;
+    padding: 3px 11px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    border: 1.3px solid currentColor;
+    background: #fff;
+}
+
+.dash-return-pill.rs-warning    { color: var(--warning-dark); }
+.dash-return-pill.rs-info       { color: var(--info-dark); }
+.dash-return-pill.rs-primary    { color: var(--processing-dark); }
+.dash-return-pill.rs-danger     { color: var(--error-dark); }
+.dash-return-pill.rs-success    { color: var(--success-dark); }
+.dash-return-pill.rs-secondary  { color: var(--disabled-dark); }
+
+/* Small action buttons within order cards */
+.dash-btn-sm {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1.5px solid;
+    transition: all 0.25s ease;
+    cursor: pointer;
+    background: transparent;
+}
+
+.dash-btn-sm-dark {
+    border-color: #000;
+    color: #000;
+}
+
+.dash-btn-sm-dark:hover {
+    background: var(--dark-red);
+    border-color: var(--dark-red);
+    color: #fff;
+}
+
+.dash-btn-sm-danger {
+    border-color: var(--error);
+    color: var(--error-dark);
+}
+
+.dash-btn-sm-danger:hover {
+    background: var(--error);
+    border-color: var(--error);
+    color: #fff;
+}
+
+.dash-return-closed-note {
+    font-size: 0.78rem;
+    color: #999;
+    margin-top: 4px;
+}
+
+/* ---------- Order Detail: Action Bar ---------- */
+.dash-detail-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.dash-detail-actions .dash-btn {
+    padding: 10px 20px;
+    font-size: 0.85rem;
+}
+
+.dash-btn-danger-solid {
+    background: var(--error);
+    color: #fff;
+    border-color: var(--error);
+}
+
+.dash-btn-danger-solid:hover {
+    background: var(--error-dark);
+    border-color: var(--error-dark);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.dash-badge-closed {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 16px;
+    border-radius: 4px;
+    background: var(--disabled-light);
+    color: var(--disabled-dark);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.dash-return-note {
+    background: var(--disabled-light);
+    border: 1.5px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 14px 16px;
+    font-size: 0.85rem;
+    color: var(--primary-color);
+    text-align: left;
+    width: 100%;
+}
+
+.dash-return-note strong { color: var(--primary-color); }
+
+/* ---------- Timeline ---------- */
+.dash-timeline {
+    position: relative;
+    padding-left: 34px;
+}
+
+.dash-timeline::before {
+    content: '';
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: #f0ece6;
+}
+
+.dash-timeline-item {
+    position: relative;
+    padding-bottom: 26px;
+}
+
+.dash-timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.dash-timeline-marker {
+    position: absolute;
+    left: -29px;
+    top: 2px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #f0ece6;
+    border: 3px solid #fff;
+    box-shadow: 0 0 0 1.5px #e0d8ca;
+}
+
+.dash-timeline-item.active .dash-timeline-marker {
+    background: var(--dark-red);
+    box-shadow: 0 0 0 1.5px var(--dark-red);
+}
+
+.dash-timeline-item h6 {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #999;
+    margin-bottom: 2px;
+}
+
+.dash-timeline-item.active h6 {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.dash-timeline-item small {
+    color: #aaa;
+    font-size: 0.78rem;
+}
+
+/* ---------- Info alert-style boxes (rejected, tracking) ---------- */
+.dash-inline-alert {
+    border-radius: 4px;
+    padding: 12px 16px;
+    font-size: 0.85rem;
+    margin-bottom: 14px;
+    border: 1.5px solid transparent;
+}
+
+.dash-inline-alert-danger {
+    background: var(--error-light);
+    color: var(--error-dark);
+    border-color: rgba(239, 68, 68, 0.25);
+}
+
+.dash-inline-alert-neutral {
+    background: #faf7f4;
+    color: var(--primary-color);
+    border-color: #f0ece6;
+    font-size: 0.82rem;
+}
+
+.dash-tracking-line {
+    font-size: 0.83rem;
+    color: var(--processing-dark);
+    margin-bottom: 6px;
+}
+
+/* ---------- Order Items list within detail card ---------- */
+.dash-item-row {
+    padding: 16px 20px;
+    border-bottom: 1px solid #f5f5f5;
+}
+
+.dash-item-row:last-child { border-bottom: none; }
+
+.dash-item-img {
+    border-radius: 4px;
+    height: 70px;
+    width: 100%;
+    object-fit: cover;
+    border: 1px solid #f0ece6;
+}
+
+.dash-item-name {
+    font-weight: 700;
+    color: var(--primary-color);
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+    text-decoration: none;
+}
+
+.dash-item-name:hover { color: var(--dark-red); }
+
+.dash-item-meta {
+    color: #999;
+    font-size: 0.8rem;
+}
+
+.dash-item-price {
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.dash-item-unit {
+    color: #999;
+    font-size: 0.78rem;
+}
+
+/* ---------- Address Card ---------- */
+.dash-address-name {
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.dash-address-line {
+    color: #555;
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+    font-family: "Sarala", sans-serif;
+}
+
+.dash-address-contact {
+    font-size: 0.85rem;
+    color: var(--primary-color);
+}
+
+.dash-address-contact.muted {
+    color: #999;
+}
+
+/* ---------- Order Summary (sticky sidebar) ---------- */
+.dash-summary-card {
+    border: 1.5px solid #f0ece6;
+    border-radius: 4px;
+    background: #fff;
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.dash-summary-header {
+    background: var(--primary-color);
+    color: #fff;
+    padding: 16px 20px;
+}
+
+.dash-summary-header h5 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.dash-summary-body {
+    padding: 20px;
+}
+
+.dash-summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    color: var(--primary-color);
+    font-family: "Sarala", sans-serif;
+}
+
+.dash-summary-row.discount { color: var(--success-dark); }
+
+.dash-summary-row .free-tag {
+    color: var(--success-dark);
+    font-weight: 700;
+}
+
+.dash-summary-divider {
+    border: none;
+    border-top: 1.5px solid #f0ece6;
+    margin: 14px 0;
+}
+
+.dash-summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dash-summary-total span:first-child {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.dash-summary-total span:last-child {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--dark-red);
+}
+
+/* ---------- Payment Info Card ---------- */
+.dash-payment-row {
+    margin-bottom: 14px;
+}
+
+.dash-payment-row:last-child { margin-bottom: 0; }
+
+.dash-payment-row strong {
+    display: block;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #999;
+    margin-bottom: 4px;
+}
+
+.dash-payment-value {
+    color: var(--primary-color);
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.dash-payment-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.dash-payment-badge.pay-warning    { background: var(--warning-light); color: var(--warning-dark); }
+.dash-payment-badge.pay-success    { background: var(--success-light); color: var(--success-dark); }
+.dash-payment-badge.pay-danger     { background: var(--error-light);   color: var(--error-dark); }
+.dash-payment-badge.pay-info       { background: var(--info-light);    color: var(--info-dark); }
+.dash-payment-badge.pay-secondary  { background: var(--disabled-light);color: var(--disabled-dark); }
+
+/* ---------- Help / Support Card ---------- */
+.dash-help-card {
+    text-align: center;
+    padding: 28px 20px;
+}
+
+.dash-help-icon {
+    font-size: 2.2rem;
+    color: var(--dark-red);
+    margin-bottom: 10px;
+    display: block;
+}
+
+.dash-help-card h6 {
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 6px;
+}
+
+.dash-help-card p {
+    color: #999;
+    font-size: 0.85rem;
+    margin-bottom: 16px;
+}
+
+/* ---------- Return Request Form ---------- */
+.dash-form-select {
+    width: 100%;
+    border-radius: 4px;
+    padding: 12px 15px;
+    border: 1.5px solid #e8e0d5;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    background: #fff;
+    font-family: "Sarala", sans-serif;
+}
+
+.dash-form-select:focus {
+    border-color: var(--dark-red);
+    box-shadow: 0 0 0 3px rgba(235, 38, 39, 0.08);
+}
+
+textarea.dash-form-control {
+    resize: vertical;
+}
+
+/* Radio group for refund method */
+.dash-radio-group {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.dash-radio-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1.5px solid #e8e0d5;
+    border-radius: 4px;
+    padding: 10px 18px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.dash-radio-option:has(input:checked) {
+    border-color: var(--dark-red);
+    background: #fef4f4;
+    color: var(--dark-red);
+}
+
+.dash-radio-option input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--dark-red);
+    cursor: pointer;
+}
+
+/* Refund details sub-box inside form */
+.dash-refund-box {
+    border: 1.5px solid #f0ece6;
+    border-radius: 4px;
+    padding: 20px;
+    background: #faf7f4;
+    margin-bottom: 24px;
+}
+
+.dash-refund-box h6 {
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dash-refund-box h6 i {
+    color: var(--dark-red);
+}
+
+/* Notice / info boxes */
+.dash-notice {
+    border-radius: 4px;
+    padding: 14px 16px;
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+    display: block;
+    border: 1.5px solid transparent;
+}
+
+.dash-notice-warning {
+    background: var(--warning-light);
+    color: var(--warning-dark);
+    border-color: rgba(245, 158, 11, 0.25);
+}
+
+.dash-notice-neutral {
+    background: #faf7f4;
+    color: var(--primary-color);
+    border-color: #f0ece6;
+}
+
+/* Items list (compact, return page) */
+.dash-return-item-row {
+    padding: 14px 20px;
+    border-bottom: 1px solid #f5f5f5;
+}
+
+.dash-return-item-row:last-child { border-bottom: none; }
+
+.dash-return-item-img {
+    border-radius: 4px;
+    height: 90px;
+    object-fit: contain;
+    border: 1px solid #f0ece6;
+}
+
+/* ---------- Policy Card (right sidebar) ---------- */
+.dash-policy-card {
+    border: 1.5px solid #f0ece6;
+    border-radius: 4px;
+    background: #fff;
+    overflow: hidden;
+}
+
+.dash-policy-header {
+    background: var(--primary-color);
+    color: #fff;
+    padding: 16px 20px;
+}
+
+.dash-policy-header h5 {
+    margin: 0;
+    font-size: 0.98rem;
+    font-weight: 700;
+}
+
+.dash-policy-body {
+    padding: 20px;
+    font-size: 0.85rem;
+    color: #555;
+    font-family: "Sarala", sans-serif;
+    line-height: 1.6;
+}
+
+.dash-policy-body p {
+    margin-bottom: 12px;
+}
+
+.dash-policy-body h6 {
+    font-weight: 700;
+    color: var(--primary-color);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+    margin-top: 4px;
+}
+
+.dash-policy-body ul {
+    padding-left: 18px;
+    margin-bottom: 14px;
+}
+
+.dash-policy-body ul li {
+    margin-bottom: 6px;
+}
+
+.dash-policy-body ul li::marker {
+    color: var(--dark-red);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 767px) {
+    .dashboard-section {
+        padding: 20px 10px;
+    }
+    .dash-stat-card {
+        padding: 20px 12px;
+    }
+    .dash-stat-icon {
+        font-size: 2rem;
+    }
+    .dash-stat-number {
+        font-size: 1.5rem;
+    }
+    .dash-panel-header,
+    .dash-account-body,
+    .dash-order-row {
+        padding: 14px 16px;
+    }
+    .dash-btn {
+        width: 100%;
+    }
+    .dash-order-card {
+        padding: 16px;
+    }
+    .dash-order-card-total {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+    .dash-addr-card {
+        padding: 16px;
+    }
+}
+
+/* ---------- Add Address CTA button ---------- */
+.dash-btn-add {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 22px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 0.88rem;
+    background: var(--primary-color);
+    color: #fff;
+    border: 1.5px solid var(--primary-color);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.dash-btn-add:hover {
+    background: var(--dark-red);
+    border-color: var(--dark-red);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(235, 38, 39, 0.25);
+}
+
+/* ---------- Saved Address Card ---------- */
+.dash-addr-card {
+    border: 1.5px solid #f0ece6;
+    border-radius: 4px;
+    background: #fff;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.dash-addr-card:hover {
+    border-color: var(--dark-red);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    transform: translateY(-3px);
+}
+
+.dash-addr-card.is-default {
+    border-color: var(--dark-red);
+    background: #fef8f7;
+}
+
+.dash-addr-name {
+    font-weight: 700;
+    color: var(--primary-color);
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+}
+
+.dash-addr-badge {
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: capitalize;
+    margin-top: 4px;
+    margin-right: 4px;
+}
+
+.dash-addr-badge.type-home    { background: var(--success-light); color: var(--success-dark); }
+.dash-addr-badge.type-work    { background: var(--primary-color); color: #fff; }
+.dash-addr-badge.type-other   { background: #f0f0f0; color: #666; }
+.dash-addr-badge.type-default { background: var(--dark-red); color: #fff; }
+
+/* Kebab menu trigger */
+.dash-addr-menu-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 4px;
+    border: none;
+    background: #f5f5f5;
+    color: var(--primary-color);
+    transition: all 0.2s ease;
+}
+
+.dash-addr-menu-btn:hover {
+    background: var(--dark-red);
+    color: #fff;
+}
+
+/* Dropdown menu (Bootstrap dropdown-menu, restyled) */
+.dash-addr-card .dropdown-menu {
+    border: 1.5px solid #f0ece6;
+    border-radius: 4px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    padding: 6px;
+    min-width: 160px;
+}
+
+.dash-addr-card .dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    padding: 8px 12px;
+    color: var(--primary-color);
+    transition: all 0.2s ease;
+}
+
+.dash-addr-card .dropdown-item:hover {
+    background: #faf7f4;
+    color: var(--dark-red);
+}
+
+.dash-addr-card .dropdown-item.text-danger:hover {
+    background: var(--error-light);
+    color: var(--error-dark);
+}
+
+.dash-addr-card .dropdown-divider {
+    margin: 4px 0;
+    border-color: #f0ece6;
+}
+
+.dash-addr-details p {
+    color: #555;
+    font-size: 0.88rem;
+    margin-bottom: 4px;
+    font-family: "Sarala", sans-serif;
+}
+
+/* ---------- Address Type Toggle (create/edit forms) ---------- */
+.dash-type-toggle {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.dash-type-option {
+    flex: 1;
+    min-width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1.5px solid #e8e0d5;
+    border-radius: 4px;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.dash-type-option:has(input:checked) {
+    border-color: var(--dark-red);
+    background: #fef4f4;
+    color: var(--dark-red);
+}
+
+.dash-type-option input[type="radio"] {
+    display: none;
+}
+
+/* Default checkbox row */
+.dash-check-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dash-check-row input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--dark-red);
+    cursor: pointer;
+}
+
+.dash-check-row label {
+    font-size: 0.9rem;
+    color: var(--primary-color);
+    cursor: pointer;
+    margin: 0;
+}

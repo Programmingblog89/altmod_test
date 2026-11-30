@@ -1,0 +1,137 @@
+.contact-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.contact-tab {
+    padding: 10px 20px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #1a1a1a;
+    text-decoration: none;
+    border-bottom: 3px solid transparent;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contact-tab.active {
+    color: #eb2627;
+    border-bottom-color: #eb2627;
+}
+
+.contact-tab-badge {
+    background: #1a1a1a;
+    color: #fff;
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-family: 'Barlow', sans-serif;
+}
+
+.contact-tab.active .contact-tab-badge {
+    background: #eb2627;
+}
+
+.contact-message-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    padding: 18px;
+    margin-bottom: 15px;
+}
+
+.contact-message-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.contact-message-sender {
+    font-family: 'Barlow', sans-serif;
+}
+
+.contact-message-date {
+    font-size: 12px;
+    color: #999;
+    margin-left: 10px;
+}
+
+.contact-message-status {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
+.status-new {
+    background: #fde8e8;
+    color: #eb2627;
+}
+
+.status-in_progress {
+    background: #fff4e0;
+    color: #b8860b;
+}
+
+.status-resolved {
+    background: #e6f4ea;
+    color: #1e7e34;
+}
+
+.contact-message-meta {
+    display: flex;
+    gap: 18px;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+}
+
+.contact-message-subject {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.contact-message-body {
+    background: #f9f9f9;
+    border-radius: 4px;
+    padding: 12px;
+    font-size: 13px;
+    color: #444;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.contact-message-resolution {
+    background: #f4faf6;
+    border-left: 3px solid #1e7e34;
+    padding: 10px 14px;
+    font-size: 13px;
+    margin-bottom: 10px;
+    border-radius: 0 4px 4px 0;
+}
+
+.contact-message-notes {
+    margin-top: 6px;
+    font-size: 13px;
+    color: #555;
+}
+
+.contact-message-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.contact-empty {
+    text-align: center;
+    padding: 40px;
+    color: #999;
+}
